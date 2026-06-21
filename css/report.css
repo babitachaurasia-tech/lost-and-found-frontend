@@ -1,0 +1,21 @@
+.report-page { padding: var(--space-10) 0 var(--space-20); display: flex; justify-content: center; }
+.report-card { width: 100%; max-width: 560px; background: var(--color-surface); border: 1px solid var(--color-border-light); border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); padding: var(--space-10); }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+
+.type-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+.type-option { position: relative; cursor: pointer; }
+.type-option input { position: absolute; opacity: 0; }
+.type-option span {
+  display: block; text-align: center; padding: var(--space-3); border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md); font-size: var(--text-sm); font-weight: 600; color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+}
+.type-option input:checked + span { border-color: var(--color-primary); background: var(--color-primary-bg); color: var(--color-primary-dark); }
+
+textarea.form-input { resize: vertical; font-family: inherit; }
+
+@media (max-width: 480px) {
+  .report-card { padding: var(--space-6); }
+  .form-row { grid-template-columns: 1fr; }
+}

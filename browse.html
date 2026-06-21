@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Items — Lost & Found Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/browse.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="navbar-brand"><span class="navbar-brand-icon">L&amp;F</span>Lost &amp; Found Portal</a>
+      <div class="navbar-links">
+        <a href="browse.html" class="navbar-link">Browse Items</a>
+        <a href="index.html#how-it-works" class="navbar-link">How It Works</a>
+      </div>
+      <div class="navbar-actions">
+        <a href="login.html" class="btn btn-ghost">Log In</a>
+        <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container browse-page">
+    <div class="browse-header">
+      <h1>Browse Items</h1>
+      <p>Search lost and found reports from the community.</p>
+    </div>
+
+    <div class="filters-bar">
+      <div class="filter-tabs" id="type-tabs">
+        <button class="filter-tab active" data-type="LOST">Lost</button>
+        <button class="filter-tab" data-type="FOUND">Found</button>
+      </div>
+
+      <input type="text" id="keyword-input" class="form-input filter-search" placeholder="Search by title or description..." />
+
+      <select id="category-select" class="form-input filter-select">
+        <option value="">All Categories</option>
+        <option value="ELECTRONICS">Electronics</option>
+        <option value="DOCUMENTS">Documents</option>
+        <option value="ACCESSORIES">Accessories</option>
+        <option value="BAGS">Bags</option>
+        <option value="KEYS">Keys</option>
+        <option value="OTHERS">Others</option>
+      </select>
+
+      <button class="btn btn-primary" id="apply-filters-btn">Apply</button>
+    </div>
+
+    <div id="results-meta" class="results-meta"></div>
+    <div id="items-grid" class="items-grid"></div>
+    <div id="empty-state" class="empty-state" style="display:none;">
+      <p>No items found matching your search.</p>
+    </div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/auth-nav.js"></script>
+  <script src="js/browse.js"></script>
+</body>
+</html>

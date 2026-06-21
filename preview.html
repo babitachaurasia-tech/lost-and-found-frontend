@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design System Preview — Lost & Found Portal</title>
+
+  <!-- Google Fonts: Inter (body) + Plus Jakarta Sans (headings) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+
+  <style>
+    /* Temporary inline preview styles — not part of the real design system */
+    .swatch-grid { display: flex; flex-wrap: wrap; gap: var(--space-6); margin: var(--space-6) 0; }
+    .swatch { width: 90px; height: 56px; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+    .swatch-label { font-size: var(--text-xs); margin-top: var(--space-2); color: var(--color-text-muted); font-weight: 500; }
+    section { margin-bottom: var(--space-12); }
+
+    /* A small realistic example: a button and a status pill, as these colors will actually be used */
+    .demo-row { display: flex; gap: var(--space-4); align-items: center; margin-top: var(--space-6); flex-wrap: wrap; }
+    .demo-btn { background: var(--color-primary); color: white; padding: var(--space-3) var(--space-6); border-radius: var(--radius-md); font-weight: 600; box-shadow: var(--shadow-primary); }
+    .demo-pill-lost { background: var(--color-accent-bg); color: var(--color-accent-dark); padding: var(--space-2) var(--space-4); border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 600; }
+    .demo-pill-found { background: var(--color-secondary-bg); color: var(--color-secondary-dark); padding: var(--space-2) var(--space-4); border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 600; }
+    .demo-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: var(--space-6); box-shadow: var(--shadow-md); max-width: 320px; }
+  </style>
+</head>
+<body>
+  <div class="container" style="padding-top: var(--space-12);">
+
+    <section>
+      <h1>Lost &amp; Found Portal</h1>
+      <p style="margin-top: var(--space-3); font-size: var(--text-lg);">This is what Plus Jakarta Sans headings paired with Inter body text look like.</p>
+    </section>
+
+    <section>
+      <h2>Color Palette</h2>
+      <p>Shown small and isolated — in real layouts these sit on white surfaces with lots of breathing room.</p>
+      <div class="swatch-grid">
+        <div>
+          <div class="swatch" style="background: var(--color-primary);"></div>
+          <p class="swatch-label">Primary</p>
+        </div>
+        <div>
+          <div class="swatch" style="background: var(--color-secondary);"></div>
+          <p class="swatch-label">Secondary</p>
+        </div>
+        <div>
+          <div class="swatch" style="background: var(--color-accent);"></div>
+          <p class="swatch-label">Accent</p>
+        </div>
+        <div>
+          <div class="swatch" style="background: var(--color-success);"></div>
+          <p class="swatch-label">Success</p>
+        </div>
+        <div>
+          <div class="swatch" style="background: var(--color-danger);"></div>
+          <p class="swatch-label">Danger</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Realistic Usage</h2>
+      <p>This is closer to how these colors actually appear in the product.</p>
+      <div class="demo-row">
+        <button class="demo-btn">Report an Item</button>
+        <span class="demo-pill-lost">Lost</span>
+        <span class="demo-pill-found">Found</span>
+      </div>
+      <div class="demo-card" style="margin-top: var(--space-6);">
+        <h4>Black Leather Wallet</h4>
+        <p style="margin-top: var(--space-2);">Lost near the library entrance on June 18th.</p>
+        <div class="demo-row" style="margin-top: var(--space-4);">
+          <span class="demo-pill-lost">Lost</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3>Heading Level 3</h3>
+      <h4>Heading Level 4</h4>
+      <p>This is a regular paragraph using Inter, showing the muted text color we use for body copy throughout the app.</p>
+    </section>
+
+  </div>
+</body>
+</html>

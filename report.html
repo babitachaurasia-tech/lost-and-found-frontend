@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Report an Item — Lost & Found Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/report.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="navbar-brand"><span class="navbar-brand-icon">L&amp;F</span>Lost &amp; Found Portal</a>
+      <div class="navbar-links">
+        <a href="browse.html" class="navbar-link">Browse Items</a>
+      </div>
+      <div class="navbar-actions"></div>
+    </div>
+  </nav>
+
+  <main class="container report-page">
+    <div class="report-card">
+      <div class="auth-header">
+        <h1>Report an Item</h1>
+        <p>Fill in as much detail as you can — it helps with finding a match.</p>
+      </div>
+
+      <form id="report-form" novalidate>
+        <div class="form-group">
+          <label class="form-label">Report Type</label>
+          <div class="type-toggle">
+            <label class="type-option">
+              <input type="radio" name="type" value="LOST" checked />
+              <span>I Lost an Item</span>
+            </label>
+            <label class="type-option">
+              <input type="radio" name="type" value="FOUND" />
+              <span>I Found an Item</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="title">Title</label>
+          <input type="text" id="title" class="form-input" placeholder="e.g. Black leather wallet" required />
+          <p class="form-error-text" id="title-error"></p>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="description">Description</label>
+          <textarea id="description" class="form-input" rows="4" placeholder="Color, brand, distinguishing features..." required></textarea>
+          <p class="form-error-text" id="description-error"></p>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="category">Category</label>
+            <select id="category" class="form-input" required>
+              <option value="">Select category</option>
+              <option value="ELECTRONICS">Electronics</option>
+              <option value="DOCUMENTS">Documents</option>
+              <option value="ACCESSORIES">Accessories</option>
+              <option value="BAGS">Bags</option>
+              <option value="KEYS">Keys</option>
+              <option value="OTHERS">Others</option>
+            </select>
+            <p class="form-error-text" id="category-error"></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="eventDate">Date</label>
+            <input type="date" id="eventDate" class="form-input" required />
+            <p class="form-error-text" id="eventDate-error"></p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="location">Location</label>
+          <input type="text" id="location" class="form-input" placeholder="e.g. Main Library, 2nd floor" required />
+          <p class="form-error-text" id="location-error"></p>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="image">Photo (optional)</label>
+          <input type="file" id="image" class="form-input" accept="image/*" />
+          <p class="form-helper">Adding a photo greatly improves match chances.</p>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg" id="report-submit-btn">Submit Report</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/form-utils.js"></script>
+  <script src="js/auth-nav.js"></script>
+  <script src="js/report.js"></script>
+</body>
+</html>

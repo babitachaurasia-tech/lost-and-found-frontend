@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Dashboard — Lost & Found Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/browse.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="navbar-brand"><span class="navbar-brand-icon">L&amp;F</span>Lost &amp; Found Portal</a>
+      <div class="navbar-links">
+        <a href="browse.html" class="navbar-link">Browse Items</a>
+        <a href="dashboard.html" class="navbar-link">Dashboard</a>
+      </div>
+      <div class="navbar-actions"></div>
+    </div>
+  </nav>
+
+  <main class="container dashboard-page">
+    <div class="dashboard-header">
+      <div>
+        <h1 id="welcome-heading">Welcome back</h1>
+        <p>Here's an overview of your activity.</p>
+      </div>
+      <a href="report.html" class="btn btn-primary">+ Report an Item</a>
+    </div>
+
+    <div class="stats-row" id="stats-row"></div>
+
+    <div class="dashboard-section-header">
+      <h2>My Listings</h2>
+    </div>
+
+    <div id="items-grid" class="items-grid"></div>
+    <div id="empty-state" class="empty-state" style="display:none;">
+      <p>You haven't reported any items yet.</p>
+      <a href="report.html" class="btn btn-primary" style="margin-top: var(--space-4);">Report your first item</a>
+    </div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/auth-nav.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
